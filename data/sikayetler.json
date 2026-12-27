@@ -1,0 +1,710 @@
+[
+  {
+    "id": 1,
+    "metin": "sokağımızda 3 gündür su yok",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 2,
+    "metin": "çöpler toplanmıyo koku var",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 3,
+    "metin": "salıncak kırık",
+    "birim": "park",
+    "tur": "kisa"
+  },
+  {
+    "id": 4,
+    "metin": "parkın önündeki yol çöktü su da birikiyor",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 5,
+    "metin": "Sabah saatlerinden beri musluklardan çamurlu ve bulanık su akıyor, içmeye çekiniyoruz.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 6,
+    "metin": "Mahalledeki ana şebeke hattında patlak var, su saatlerdir boşa akıp gidiyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 7,
+    "metin": "Üst katlara su basıncı hiç çıkmıyor, akşamları kombi bile çalışmıyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 8,
+    "metin": "Bina önündeki kanalizasyon hattı tıkandı, pis su geri tepiyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 9,
+    "metin": "Nilüfer tarafındaki sitemizde haber verilmeden su kesintisi yapıldı, ne zaman gelecek?",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 10,
+    "metin": "Su sayacının olduğu kutunun içinde sürekli sızıntı var, duvar tamamen nemlendi.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 11,
+    "metin": "Yağmur gideri tamamen tıkalı olduğu için en ufak sağanakta bodrum katı su basıyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 12,
+    "metin": "Çeşmeden gelen suda yoğun klor kokusu hissediliyor, su kalitesinin kontrol edilmesini rica ederiz.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 13,
+    "metin": "Ana vana çevresinde su kaçağı oluşmuş, günlerdir sızmaya devam ediyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 14,
+    "metin": "Osmangazi merkezde iki gündür geceleri sular kesiliyor, planlı kesinti duyurusunda da görünmüyor.",
+    "birim": "su",
+    "tur": "normal"
+  },
+  {
+    "id": 15,
+    "metin": "Ana boru patladı.",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 16,
+    "metin": "Musluktan su akmıyor.",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 17,
+    "metin": "Kanalizasyon taştı, acil ekip lazım.",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 18,
+    "metin": "Su basıncı çok düşük.",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 19,
+    "metin": "Şebekede sızıntı var.",
+    "birim": "su",
+    "tur": "kisa"
+  },
+  {
+    "id": 20,
+    "metin": "sular kesik sabahtan beri bi aciklama yokmu",
+    "birim": "su",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 21,
+    "metin": "boru patlamis mahalle dere gibi akiyo",
+    "birim": "su",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 22,
+    "metin": "muslukdan bulanik su geliyo icilmiyo",
+    "birim": "su",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 23,
+    "metin": "kanalzasyon tikanmis bodruma pis su doluyo",
+    "birim": "su",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 24,
+    "metin": "Ana caddedeki asfalt tamamen aşınmış, araçların alt takımları zarar görüyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 25,
+    "metin": "Okul önündeki yaya geçidi çizgileri silinmiş, sürücüler yayaları fark etmiyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 26,
+    "metin": "Kaldırım taşları yerinden oynadığı için özellikle yaşlılar yürürken düşme tehlikesi yaşıyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 27,
+    "metin": "Köşe başındaki rögar kapağı kırılmış, gece fark edilmezse büyük kaza çıkabilir.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 28,
+    "metin": "Mahalle girişindeki derin çukur haftalardır kapatılmadı, sürücüler karşı şeride geçmek zorunda kalıyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 29,
+    "metin": "Yıldırım tarafındaki yokuşta parke taşları çöktü, yol yüzeyi tamamen dalgalı hale geldi.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 30,
+    "metin": "Kavşaktaki hız kesici kasis parçalanmış, demirleri dışarı çıkmış durumda.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 31,
+    "metin": "Altyapı çalışmasından sonra kazılan yol düzgün yamanmadı, asfalt hâlâ çok engebeli.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 32,
+    "metin": "Engelli rampasının bulunduğu kaldırım kenarı kırık, tekerlekli sandalye ile geçilemiyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 33,
+    "metin": "Sanayi bağlantı yolunda ciddi göçük oluştu, ağır vasıtalar geçtikçe daha da büyüyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 34,
+    "metin": "Orta refüjdeki bordür taşları devrilmiş ve şeride taşmış durumda, trafik güvenliğini tehdit ediyor.",
+    "birim": "yol",
+    "tur": "normal"
+  },
+  {
+    "id": 35,
+    "metin": "Asfalt çöktü.",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 36,
+    "metin": "Kaldırım taşları kırık.",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 37,
+    "metin": "Rögar kapağı yok.",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 38,
+    "metin": "Yolda derin çukur var.",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 39,
+    "metin": "Yaya geçidi silinmiş.",
+    "birim": "yol",
+    "tur": "kisa"
+  },
+  {
+    "id": 40,
+    "metin": "yollar delik desik asvalt dokulmus araclar gecemiyo",
+    "birim": "yol",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 41,
+    "metin": "kaldirm cok bozuk yuruyemiyoz bebek arabasi gitmiyo",
+    "birim": "yol",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 42,
+    "metin": "logar kapagi kirik cukur olusmus acil bakin",
+    "birim": "yol",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 43,
+    "metin": "mahalle girisinde gocuk var yama yapilmiyo aylardir",
+    "birim": "yol",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 44,
+    "metin": "Mahalledeki çöp konteynerleri ağzına kadar doldu, poşetler etrafa saçılmış durumda.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 45,
+    "metin": "Semt pazarı dağıldıktan sonra meydan hiç süpürülmedi, sebze artıkları her yerde.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 46,
+    "metin": "Yeraltı çöp konteynerinin kapağı arızalı olduğu için çöpler dışarıda birikiyor.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 47,
+    "metin": "Sokağımızda günlerdir süpürge aracı geçmedi, kuru yaprak ve izmaritler birikmiş.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 48,
+    "metin": "Geri dönüşüm kutuları haftalardır boşaltılmıyor, kağıt ve plastik ambalajlar taştı.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 49,
+    "metin": "Boş arsanın kenarına moloz ve eski ev eşyası bırakılmış, çevre çok kötü görünüyor.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 50,
+    "metin": "Çöp konteynerleri boşaltılırken etrafa yayılan atıklar yüzünden ağır koku oluştu.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 51,
+    "metin": "Osmangazi tarafındaki ara sokaklarda çöp toplama saatleri düzensiz, bazı günler hiç alınmıyor.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 52,
+    "metin": "Konteynerlerin düzenli yıkanıp dezenfekte edilmesini istiyoruz, sıcak havalarda sinek bastı.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 53,
+    "metin": "Pazar çıkışı bırakılan kasalar ve karton atıklar hâlâ temizlenmedi.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 54,
+    "metin": "Sokak başlarındaki küçük çöp kutularının çoğu yıpranmış, altından atıklar yere dökülüyor.",
+    "birim": "temizlik",
+    "tur": "normal"
+  },
+  {
+    "id": 55,
+    "metin": "Konteyner ağzına kadar dolu.",
+    "birim": "temizlik",
+    "tur": "kisa"
+  },
+  {
+    "id": 56,
+    "metin": "Sokak çok pis, süpürülmüyor.",
+    "birim": "temizlik",
+    "tur": "kisa"
+  },
+  {
+    "id": 57,
+    "metin": "Ağır çöp kokusu var.",
+    "birim": "temizlik",
+    "tur": "kisa"
+  },
+  {
+    "id": 58,
+    "metin": "Moloz yığını kaldırılsın.",
+    "birim": "temizlik",
+    "tur": "kisa"
+  },
+  {
+    "id": 59,
+    "metin": "konteynir tasdi pislikden gecilmiyo sinek oldu her yer",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 60,
+    "metin": "pazar yeri temizlenmemis heryer cop icinde kalmis",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 61,
+    "metin": "cop arabasi ugramiyo bu mahalleye kac gundur koku dayanlmaz",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 62,
+    "metin": "geri donusum kutulari dolmus tasmis kimse almiyo",
+    "birim": "temizlik",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 63,
+    "metin": "Sabah işe gidiş saatlerinde Görükle hattındaki otobüsler çok seyrek geliyor, durakta yarım saat bekliyoruz.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 64,
+    "metin": "Bursaray vagonlarında akşam yoğunluğunda klima çalışmıyor, nefes almak zorlaşıyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 65,
+    "metin": "Tramvay durağındaki dijital bilgilendirme ekranı arızalı, bir sonraki seferin ne zaman geleceği görünmüyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 66,
+    "metin": "Mahallemizden geçen otobüs şoförü durakta bekleyen yolcuları görmezden gelip durmadan geçti.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 67,
+    "metin": "Akşam saat dokuzdan sonra ilçe merkezine giden son seferler sürekli iptal ediliyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 68,
+    "metin": "Metro istasyonundaki yürüyen merdiven iki haftadır çalışmıyor, yaşlı yolcular çok zorlanıyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 69,
+    "metin": "Otobüs durağının yan camı kırılmış, rüzgârlı havalarda bekleyen yolcular üşüyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 70,
+    "metin": "BursaKart bakiye yükleme cihazı istasyonda kart okumuyor, vatandaşlar mağdur oluyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 71,
+    "metin": "Hafta sonu Mudanya yönüne giden otobüs seferlerinin artırılmasını talep ediyoruz, araçlar tıklım tıklım.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 72,
+    "metin": "Aktarma istasyonundaki turnikelerin ikisi arızalı olduğu için girişte uzun kuyruk oluşuyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 73,
+    "metin": "Üniversite hattındaki otobüsler tarifede yazan saatlere uymuyor, her sabah ciddi gecikme yaşanıyor.",
+    "birim": "ulasim",
+    "tur": "normal"
+  },
+  {
+    "id": 74,
+    "metin": "Otobüs yine gelmedi.",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 75,
+    "metin": "Metro çok kalabalık.",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 76,
+    "metin": "Durak tabelası kırık.",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 77,
+    "metin": "Tramvay seferleri gecikiyor.",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 78,
+    "metin": "Bilet dolum makinesi çalışmıyor.",
+    "birim": "ulasim",
+    "tur": "kisa"
+  },
+  {
+    "id": 79,
+    "metin": "otobus gelmiyo yarim saattir durakda bekliyoz",
+    "birim": "ulasim",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 80,
+    "metin": "bursaray cok dolu kapi kapanmiyo ek sefer koyun artik",
+    "birim": "ulasim",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 81,
+    "metin": "sofer durakda durmadi el ettim bakmadi bile",
+    "birim": "ulasim",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 82,
+    "metin": "tramvay gecikyo her gun ise gec kaliyoz",
+    "birim": "ulasim",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 83,
+    "metin": "Mahalle parkındaki çocuk oyun grubunun kaydırağı çatlamış, çocuklar için tehlike oluşturuyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 84,
+    "metin": "Akşam saatlerinde parkın aydınlatma lambaları yanmıyor, içerisi zifiri karanlık kalıyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 85,
+    "metin": "Parktaki ahşap bankların çoğu çürümüş ve tahtaları eksik, oturacak sağlam yer yok.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 86,
+    "metin": "Nilüfer tarafındaki yeşil alanda çimler çok uzadı, haftalardır biçilmiyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 87,
+    "metin": "Park içindeki büyük ağacın kuru dalları fırtınada kırılmak üzere, budanması gerekiyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 88,
+    "metin": "Çocuk oyun alanındaki kauçuk kaplama yer yer soyulmuş, koşan çocuklar takılıp düşüyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 89,
+    "metin": "Açık hava spor aletlerinin vidaları gevşemiş, kullanırken ses çıkarıp sallanıyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 90,
+    "metin": "Parktaki çardakların çatısı delinmiş, güneşten korumuyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 91,
+    "metin": "Parktaki mevsimlik çiçekler ve fidanlar bakımsızlıktan kurumuş, peyzaj düzenlemesi yapılmasını rica ederiz.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 92,
+    "metin": "Tahterevalli mekanizması paslanmış ve sabitlenmemiş, küçük çocuklar binemiyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 93,
+    "metin": "Yıldırım tarafındaki mahalle parkının etrafındaki tel çitler sökülmüş, çocuklar dışarı fırlayabiliyor.",
+    "birim": "park",
+    "tur": "normal"
+  },
+  {
+    "id": 94,
+    "metin": "Park lambaları yanmıyor.",
+    "birim": "park",
+    "tur": "kisa"
+  },
+  {
+    "id": 95,
+    "metin": "Kaydırak kırılmış.",
+    "birim": "park",
+    "tur": "kisa"
+  },
+  {
+    "id": 96,
+    "metin": "Banklar kırık, oturulmuyor.",
+    "birim": "park",
+    "tur": "kisa"
+  },
+  {
+    "id": 97,
+    "metin": "Çimler çok uzamış.",
+    "birim": "park",
+    "tur": "kisa"
+  },
+  {
+    "id": 98,
+    "metin": "parkin isiklari yanmiyo aksam cok karanlik oluyo",
+    "birim": "park",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 99,
+    "metin": "cocuk parkindaki kaydrak ve salncak kirik tamir edilmiyo",
+    "birim": "park",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 100,
+    "metin": "agac dallari cok uzamis budanmasi lazm",
+    "birim": "park",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 101,
+    "metin": "parkda otlar diz boyu olmus banklar hep kirik",
+    "birim": "park",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 102,
+    "metin": "Otobüs durağının yanındaki çöp konteyneri devrilmiş, etrafı pis kokuyor ve bekleyemiyoruz.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 103,
+    "metin": "Parktaki yürüyüş alanının hemen kenarında çöpler günlerdir toplanmıyor, banklara oturulmuyor.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 104,
+    "metin": "Sokağımızdaki boru patlayınca asfalt tamamen kabardı ve kaldırım taşları çöktü.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 105,
+    "metin": "Durak önündeki yol çok bozuk olduğu için otobüsler yanaşamıyor.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 106,
+    "metin": "Kanalizasyon taştığı için mahallede hem pis su akıyor hem de çöp kokusundan durulmuyor.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 107,
+    "metin": "Park girişindeki kaldırım kırık ve akşamları aydınlatma da yanmıyor.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 108,
+    "metin": "Tramvay hattının yanındaki ağaç dalları tellere değiyor, budanmazsa seferler aksayabilir.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 109,
+    "metin": "Yan binadaki işletme gece geç saatlere kadar yüksek sesle müzik açıyor, uyuyamıyoruz.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 110,
+    "metin": "Mahalledeki sahipsiz köpeklerden biri yaralanmış, veteriner ekiplerinin ilgilenmesini rica ediyorum.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 111,
+    "metin": "Emlak vergisi taksit ödememi sistem üzerinden yapamıyorum, sürekli hata veriyor.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 112,
+    "metin": "Semt pazarında etiket fiyatı olmadan satış yapan tezgâhlar denetlensin.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 113,
+    "metin": "Belediye kültür ve sanat kurslarına kayıt tarihleri ne zaman başlayacak, bilgi alabilir miyim?",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 114,
+    "metin": "Acil ilgilenin lütfen.",
+    "birim": "insana_birak",
+    "tur": "kisa"
+  },
+  {
+    "id": 115,
+    "metin": "Sorun hâlâ çözülmedi.",
+    "birim": "insana_birak",
+    "tur": "kisa"
+  },
+  {
+    "id": 116,
+    "metin": "Mahallemizde haftalardır bildirdiğimiz durumla ilgili kimse gelip bakmadı, mağduruz.",
+    "birim": "insana_birak",
+    "tur": "belirsiz"
+  },
+  {
+    "id": 117,
+    "metin": "burasi cok kotu durumda bi el atin artik",
+    "birim": "insana_birak",
+    "tur": "yazim_hatali"
+  },
+  {
+    "id": 118,
+    "metin": "kac kere yazdik hala ayni ilgilenen yokmu",
+    "birim": "insana_birak",
+    "tur": "yazim_hatali"
+  }
+]
