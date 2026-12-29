@@ -30,7 +30,7 @@
 3. **Temizlik İşleri (`temizlik`):** `çöpler toplanmıyo koku var`
 4. **Ulaşım (`ulasim`):** `otobüs 40 dk gelmedi 1/K hattı`
 5. **Park ve Bahçeler (`park`):** `parktaki salıncak kırık`
-6. **Belirsiz / İnsana Yönlendir (`insana_birak`):** `parkın önündeki yol çöktü su da birikiyor`
+6. **Belirsiz / İnsana Yönlendir (`insana_birak`):** `hem yolda çukur var hem de otobüs buradan geçmiyor`
 
 ---
 
